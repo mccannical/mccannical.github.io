@@ -1,6 +1,6 @@
 # Jesse McCann
 
-**Staff Infrastructure Engineer - Platform, Cloud & AI Infrastructure**
+**Staff Infrastructure Engineer - Cloud Platforms, Kubernetes & SRE**
 
 Philadelphia, PA | jesse@mccannical.com | 818-403-8142
 linkedin.com/in/jessemccann | github.com/mccannical | mccannical.com
@@ -9,67 +9,65 @@ linkedin.com/in/jessemccann | github.com/mccannical | mccannical.com
 
 ## PROFESSIONAL SUMMARY
 
-Fifteen years across the infrastructure stack: highly available enterprise systems, a rocket company's
-mission systems, a national-security R&D lab, a pre-IPO hyperscale platform, and now greenfield AI
-infrastructure. The throughline never changes - turn fragile, manual operations into one-command
-automation, and help the people around me ship reliably. Multi-cloud
-(AWS, GCP, Azure), Kubernetes, Terraform / OpenTofu, and enterprise AI platforms; FedRAMP Moderate and
-NIST 800-171; mentor to 10+ engineers.
+Fifteen years building and operating production infrastructure across regulated cloud platforms, a rocket company's mission systems, a national-security R&D lab, a pre-IPO hyperscale company, and multi-tenant Kubernetes environments. The throughline never changes: turn fragile, manual operations into deterministic automation, cut MTTR with better tooling, and help the engineers around me ship reliably. Multi-cloud (AWS, AWS GovCloud, GCP, GCP Assured Workloads), Kubernetes, OpenTofu/Terraform, Go/Python, FedRAMP Moderate & NIST 800-171; mentor to 10+ engineers.
 
 ## TECHNICAL SKILLS
 
-- **Cloud & Infrastructure:** AWS, GCP, Azure, Kubernetes (GKE), Terraform / OpenTofu, Ansible, Docker, Linux
-- **Languages:** Python, Go, Bash, PowerShell, SQL
-- **Identity & Access:** Microsoft Entra ID, Workforce Identity Federation, OIDC, SAML, least-privilege IAM, SCIM
-- **AI Platform & Infrastructure:** Gemini Enterprise (Agentspace), Vertex AI, GitHub Copilot, multi-agent orchestration, MCP / agentic tooling
-- **Automation & Integration:** Workato, Workday, CI/CD (GitHub Actions, Cloud Build, GitLab CI), mise, uvx, Git
-- **Observability & Data:** OpenSearch, Apache Kafka, ELK Stack, PRTG
-- **Security & Compliance:** FedRAMP (Moderate), NIST 800-171, Zero Trust, vulnerability management, continuous monitoring
+- **Cloud & Orchestration:** AWS (Commercial & GovCloud), GCP (Commercial, Assured Workloads, GKE, Cloud Run, PSA/Andromeda), Kubernetes, ArgoCD, Docker, Linux
+- **IaC, Languages & CI/CD:** OpenTofu / Terraform, Ansible, Python, Go, Bash, GitHub Actions, Cloud Build, GitLab CI
+- **Data & Observability:** OpenSearch (Operator, Canonical Charmed/Juju, AWS, Aiven), Grafana / LGTM Stack, CloudWatch, Cloud Monitoring, Neo4j / CNCF Cartography
+- **Security & Compliance:** FedRAMP Moderate, NIST 800-171, FIPS-compliant containers, Zero Trust, Microsoft Entra ID, Workload/Workforce Identity Federation (WIF), OIDC/SAML, least-privilege IAM, air-gapped deployments
+- **AI & Platform Engineering:** Internal Developer Platforms (IDP), Vertex AI, Google ADK, multi-agent orchestration harnesses, MCP tooling
 
 ## PROFESSIONAL EXPERIENCE
 
 ### Site Reliability Engineer, DAS Cloud
 **DTEX Systems - Greater Philadelphia | May 2024 - Present**
 
-Greenfield platform work on multi-tenant DAS Cloud - design, process, and mentoring - working alongside customers and teammates to take new deployments from proof-of-concept to production.
+- Greenfielded the FedRAMP-aligned **GCP Assured Workloads** environment (hybrid Linux VM application tier + Kubernetes data plane) and operate multi-tenant DAS Cloud across four regulated environments: **AWS, AWS GovCloud, GCP, and GCP Assured Workloads**.
+- Built end-to-end, zero-touch environment provisioning with **OpenTofu/Terraform, Ansible, Python, and Bash**, cutting new-customer deployments from days of manual setup to one command (~1 hour); automated app-to-data-plane connectivity across GCP Private Service Access (Andromeda internal networking mesh).
+- Delivered production **GKE + OpenSearch Operator** and **Canonical Charmed/Juju OpenSearch** architectures alongside AWS/Aiven evaluations (Cluster Insights, UltraWarm/cold storage, in-place upgrades), and shipped **FIPS-compliant container builds** and a **Docker-packaged air-gapped installer** for restricted customer environments.
+- Reduced MTTR by building custom **Python/TUI diagnostic dashboards** and automated log + GCP/AWS API scanners for rapid incident triage; led customer-impacting incident resolution across OpenSearch health, storage exhaustion, certificate expiry, and message-queue pressure.
+- Closed critical **FedRAMP Moderate** controls (SSH hardening, key rotation, SAML protection for Nessus, scanner evidence, Salt/Zabbix remediation, GitLab CI/server upgrades) and hardened production IAM, multi-AZ RDS, immutable backups, and CloudWatch-to-Slack alerting.
+- Defined Terraform module standards and facade patterns, split the SRE monorepo into independently managed repositories, automated local developer setups with Python and `mise`, and mentored/scaled the SRE team.
 
-- Partnered with customers and across SRE, Service Desk, and engineering teams to onboard new clients - carrying their environments from first proof-of-concept to steady-state production.
-- Built a multi-cloud Kubernetes deployment platform (Terraform / OpenTofu) that cut new-customer environment provisioning from days of manual work to one command and ~1 hour, and reduced monthly cloud spend 45% through Cloud Custodian policy automation.
-- Designed an internal multi-agent AI platform (Vertex AI + Copilot) with a durable issue graph for long-running agent work, now the team's blueprint for large-scale legacy refactoring.
-- Defined Terraform style and module standards, introduced a facade-based infrastructure pattern, split the SRE monorepo into independently managed repositories, and shipped DAS Terraform and Ansible releases.
-- Closed critical FedRAMP controls (SSH hardening, key rotation, SAML protection for Nessus, scanner evidence, Salt/Zabbix remediation, GitLab upgrades) and expanded production IAM controls across RDS, CloudWatch, logging, Lambda, and snapshots.
-- Evaluated and delivered multiple OpenSearch architectures (AWS, Aiven, Canonical Charmed with Juju), adopting Cluster Insights, UltraWarm/cold storage, and in-place DAS upgrades; completed GCP commercial productionization.
-- Improved detection and recovery via DAS CloudWatch alerting, CloudWatch-to-Slack integration, a service-status page, RDS snapshots, immutable backups, and multi-AZ conversion; led resolution of customer-impacting incidents involving Elasticsearch health, storage, certificate expiry, and message-queue pressure.
+### Principal Infrastructure Consultant (Fractional)
+**BlackLine - Greater Philadelphia | May 2025 - Present**
 
-### Senior Systems Infrastructure Engineer, Corporate IT (Consultant)
-**BlackLine - Greater Philadelphia | 2025 - Present**
-
-A return to BlackLine to modernize at the AI frontier: Vertex AI and Gemini Enterprise at scale, and modernizing code, process, people, and workflow.
-
-- Launched BlackLine's Gemini Enterprise (Agentspace) platform: stood up Dev, Test, and Prod environments and data connectors (SharePoint, OneDrive, Outlook, Teams, Jira, Confluence), moved apps from SAML to OIDC, and restricted production data access.
-- Designed and delivered a standalone, Terraform-managed GCP tenant for AI and agent workloads - org and folder structure, least-privilege IAM for citizen developers, network and tenant isolation, and a reusable Terraform module for business-unit agent projects.
-- Implemented Workforce Identity Federation between Microsoft Entra ID and GCP; added a vaulted break-glass account and dedicated elevated accounts, and removed over-privileged IAM bindings and legacy admin tiers.
-- Established infrastructure-as-code and release discipline (Terraform state migration, centralized configuration, semantic versioning, Conventional Commits, release pipelines) and built self-service AI Playgrounds with automatic TTL cleanup and a versioned library of reusable AI skills.
-- Automated the employee lifecycle (PowerShell onboarding/offboarding, scheduled Workday export, daily reports, PRTG monitoring) and delivered Workato SSO/SCIM and a Confluence OAuth connector.
+- Architected a standalone, **OpenTofu/Terraform-managed multi-tenant GCP platform** for AI and agent workloads - org/folder isolation, least-privilege IAM, GKE/ArgoCD GitOps foundations, reusable business-unit modules, and TTL-cleaned sandboxes.
+- Built an **Internal Developer Platform (IDP)** governing Vertex AI, Google ADK, and Cloud Run workloads with **CNCF Cartography + Neo4j IAM blast-radius/access graphs**, Cloud Monitoring + Grafana/LGTM observability, automated posture/drift checks, and **keyless Microsoft Entra ID-to-GCP Workforce Identity Federation (WIF)** with OIDC replacing static credentials and legacy admin tiers.
+- Designed reusable agentic engineering harnesses, MCP/skill libraries, and GitHub Actions/IaC release discipline (Terraform state migrations, semantic versioning, CI/CD pipelines) to standardize platform delivery.
 
 ### Sr. Cloud Systems Engineer / Technical Lead
 **Confluent - Mountain View, CA | Nov 2020 - Apr 2024**
 
-Hyperscale and real autonomy: Go and Kubernetes at the company behind enterprise Apache Kafka, through pre-IPO, IPO, and post-IPO growth.
-
-- Built and operated Go and Python infrastructure services on GCP Cloud Run, with CI/CD from GitHub through Cloud Build; deployed GKE with Terraform and custom Go cluster-management tooling.
-- Led a multi-quarter Zero Trust network rollout (Palo Alto) for a global workforce, writing the allow-list automation so the cutover caused zero work interruptions.
-- Killed a proposed GitHub EMU migration by building proof-of-concept tooling to quantify its blast radius; presented findings to InfoSec, TPM, and Engineering leadership to steer the decision to GitHub Enterprise. Mentored 10 engineers across the infrastructure teams.
+- Built and operated **Go and Python backend infrastructure services** on GCP Cloud Run (content-based email interception and routing) with GitHub + Cloud Build CI/CD, and maintained Terraform-managed GKE infrastructure.
+- Led a multi-quarter global **Zero Trust VPN rollout (Palo Alto)** through pre-IPO and IPO growth, writing allow-list automation that enabled zero-disruption cutover across the global workforce.
+- Evaluated a proposed GitHub EMU migration by building proof-of-concept analysis quantifying security posture and **Go codebase/module blast radius**; presented findings to InfoSec, TPM, and Engineering leadership to steer the company away from GitHub Enterprise.
+- Scaled infrastructure team capabilities and mentored **10 engineers** through rapid pre-IPO to post-IPO growth.
 
 ### Staff System Engineer
 **BlackLine - Woodland Hills, CA | Feb 2018 - Nov 2020**
 
-First move into cloud at a large, audited company - GCP, Python, and Terraform, where scale and auditability were the point. Migrated 4 Nutanix clusters, 30 servers, and 10 applications to GCP; ran the Atlassian stack (3,000 users) in high availability and automated HRIS, deployment, and patching, saving 10-15 hours per week.
+- Migrated 4 Nutanix clusters, 30 servers, and 10 applications into audited GCP infrastructure using Python and Terraform; operated the Atlassian stack (3,000 users) in high availability and automated deployment, patching, and HRIS workflows (saving 10-15 hours/week).
+- Mentored the systems engineering team and upskilled engineers on Git, DevOps workflows, Infrastructure as Code (Terraform), and GCP.
 
-### Earlier Roles
+### Senior System Engineer to IT Manager
+**Applied Minds - Burbank, CA | 2014 - 2018**
 
-**Server Support Engineer, Publix Super Markets** (2007-2012) - first tech job: cut my teeth on scaled, redundant enterprise systems where uptime was the whole story. **Senior Systems Engineer, Virgin Galactic** (2012-2014) - scrappy, fast-moving startup; multidisciplinary work across rockets, simulators, and systems, where the cost of a crash is real. **Senior System Engineer to IT Manager, Applied Minds** (2014-2018) - an R&D playground: AI, cybersecurity, national security, systems engineering, and management; led NIST 800-171 compliance and a 99.99%-uptime AWS migration.
+- National-security R&D lab spanning AI, cybersecurity, and systems engineering; led **NIST 800-171** compliance and a **99.99%-uptime AWS migration**.
 
-## EDUCATION, CERTIFICATIONS & PUBLICATIONS
+### Senior Systems Engineer
+**Virgin Galactic - Mojave, CA | 2012 - 2014**
 
-- AWS Certified Solutions Architect - Associate | Technical Mentor, Princeton University
+- Multidisciplinary infrastructure across rockets, simulators, and mission systems in a high-consequence startup environment.
+
+### Server Support Engineer
+**Publix Super Markets - Lakeland, FL | 2007 - 2012**
+
+- Operated high-availability, redundant enterprise Linux/Windows systems at scale.
+
+## EDUCATION & CERTIFICATIONS
+
+- AWS Certified Solutions Architect - Associate
+- Technical Mentor, Princeton University
